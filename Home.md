@@ -34,3 +34,11 @@ This database is designed to store information about the calls of users in the s
         * As a system Manager, I want to get a call cost report for all employees over time.
         * As a system Manager, I want to get a call expense report for a specific employee.
         * As a system Manager, I want to get a report on the most expensive calls and the employees who made them.
+* As a system Manager, I want to receive a report on the distribution of call directions for system analysis.
+    * Acceptance criteria:
+        * As a system Manager, I want to get a report on the number of incoming calls.
+        * As a system Manager, I want to receive a report on the number of outgoing calls.
+        * As a system Manager, I want to get a report on the number of outgoing calls within the system .
+        * As a system Manager, I want to get a report on the number of outgoing calls outside the system.
+
+
