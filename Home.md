@@ -13,3 +13,24 @@
 # System
 ***
 This database is designed to store information about the calls of users in the system. Data in such a system displays information about all incoming and outgoing calls made within the system and beyond. Such data organization can be used in corporate communications in office systems, call centers, support services, online shopping service systems. Such a system allows you to track the most active users, to calculate the cost of conversations depending on their type or for a specific user.
+
+# User Stories
+***
+* As a user, I want to know the number of my colleagues to make a call.
+    * Acceptance criteria:
+        * As a user I can see the numbers of all colleagues and a list of their names.
+        * As a user I can see the number of a particular person by his ID.
+        * As a user I can see the number of a particular person by his name.
+    * Error handling:
+        * If there are no matches when searching by name or ID, inform the user that no matches were found and prompt for other data.
+* As a system Manager, I want to get a report on the workload of employees to assess their performance.
+    * Acceptance criteria:
+        * As a system Manager, I want to receive the total number of calls over a period of time.
+        * As a system Manager, I want to get total call time over a period of time.
+        * As a system Manager, I want to get the list of users with the highest number of calls.
+        * As a system Manager, I want to get a list of users with the most talk time.
+* As a system Manager, I want to receive a report on the cost of calls to analyze the state of the company.
+    * Acceptance criteria:
+        * As a system Manager, I want to get a call cost report for all employees over time.
+        * As a system Manager, I want to get a call expense report for a specific employee.
+        * As a system Manager, I want to get a report on the most expensive calls and the employees who made them.
