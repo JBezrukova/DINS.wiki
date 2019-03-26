@@ -41,4 +41,8 @@ This database is designed to store information about the calls of users in the s
         * As a system Manager, I want to get a report on the number of outgoing calls within the system .
         * As a system Manager, I want to get a report on the number of outgoing calls outside the system.
 
+# Use Case
+***
+
+![](https://github.com/JBezrukova/DINS/blob/master/useCase1.bmp)
 
