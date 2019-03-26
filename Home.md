@@ -16,11 +16,11 @@ This database is designed to store information about the calls of users in the s
 
 # User Stories
 ***
-* As a user, I want to know the number of my colleagues to make a call.
+* As a user, I want to know the phone number of my colleagues to make a call.
     * Acceptance criteria:
-        * As a user I can see the numbers of all colleagues and a list of their names.
-        * As a user I can see the number of a particular person by his ID.
-        * As a user I can see the number of a particular person by his name.
+        * As a user I can see the phone numbers of all colleagues and a list of their names.
+        * As a user I can see the phone number of a particular person by his ID.
+        * As a user I can see the phone number of a particular person by his name.
     * Error handling:
         * If there are no matches when searching by name or ID, inform the user that no matches were found and prompt for other data.
 * As a system Manager, I want to get a report on the workload of employees to assess their performance.
